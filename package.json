@@ -1,0 +1,9 @@
+{
+  "name": "fartnite-online",
+  "version": "1.0.0",
+  "private": true,
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=20" },
+  "dependencies": { "compression": "^1.7.4", "express": "^4.21.0", "peer": "^1.0.2" }
+}
